@@ -1,0 +1,67 @@
+===== IPL MATCH ANALYZER REPORT =====
+
+DATASET OVERVIEW
+Total rows: 1095
+Total columns: 20
+
+TEAM PERFORMANCE
+                       Team  Played  Won     Win %
+             Mumbai Indians     261  144 55.172414
+        Chennai Super Kings     237  138 58.227848
+      Kolkata Knight Riders     251  131 52.191235
+Royal Challengers Bangalore     237  116 48.945148
+           Rajasthan Royals     219  112 51.141553
+            Kings XI Punjab     190   88 46.315789
+        Sunrisers Hyderabad     182   88 48.351648
+           Delhi Daredevils     159   67 42.138365
+             Delhi Capitals      91   48 52.747253
+            Deccan Chargers      75   29 38.666667
+             Gujarat Titans      45   28 62.222222
+       Lucknow Super Giants      43   24 55.813953
+               Punjab Kings      56   24 42.857143
+              Gujarat Lions      30   13 43.333333
+              Pune Warriors      45   12 26.666667
+     Rising Pune Supergiant      16   10 62.500000
+Royal Challengers Bengaluru      15    7 46.666667
+       Kochi Tuskers Kerala      14    6 42.857143
+    Rising Pune Supergiants      14    5 35.714286
+
+TOSS ANALYSIS
+Matches with a winner: 1090
+Toss winner won: 554
+Toss winner lost: 536
+Win percentage: 50.83%
+
+
+TOP 10 PLAYERS
+player_of_match
+AB de Villiers    25
+CH Gayle          22
+RG Sharma         19
+DA Warner         18
+V Kohli           18
+MS Dhoni          17
+SR Watson         16
+YK Pathan         16
+RA Jadeja         16
+SP Narine         15
+
+SEASON-WISE MATCHES
+season
+2007/08    58
+2009       57
+2009/10    60
+2011       73
+2012       74
+2013       76
+2014       60
+2015       59
+2016       60
+2017       59
+2018       60
+2019       60
+2020/21    60
+2021       60
+2022       74
+2023       74
+2024       71
